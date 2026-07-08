@@ -1,0 +1,81 @@
+{
+  "triggers": [
+    {
+      "id": "t_001",
+      "kind": "research_digest_release",
+      "scope": "merchant",
+      "source": "external",
+      "urgency": 2,
+      "payload": {"digest_week": "2026-W26", "category": "dentists"},
+      "suppression_key": "research:dentists:2026-W26",
+      "expires_at": "2026-07-06T00:00:00Z"
+    },
+    {
+      "id": "t_002",
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "source": "internal",
+      "merchant_id": "m_002",
+      "urgency": 4,
+      "payload": {"metric": "calls", "delta_pct": -31, "current": 21, "prev": 31},
+      "suppression_key": "perf_dip:calls:m_002",
+      "expires_at": "2026-07-01T00:00:00Z"
+    },
+    {
+      "id": "t_003",
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "source": "external",
+      "merchant_id": "m_003",
+      "urgency": 4,
+      "payload": {"distance_m": 400, "price_point": 999, "locality": "Andheri West"},
+      "suppression_key": "competitor:m_003:2026-W26",
+      "expires_at": "2026-07-03T00:00:00Z"
+    },
+    {
+      "id": "t_004",
+      "kind": "recall_due",
+      "scope": "customer",
+      "source": "internal",
+      "merchant_id": "m_001",
+      "customer_id": "c_001",
+      "urgency": 3,
+      "payload": {"last_visit": "2025-12-10", "due_date": "2026-06-10", "service": "cleaning"},
+      "suppression_key": "recall:m_001:c_001:2026-06",
+      "expires_at": "2026-07-10T00:00:00Z"
+    },
+    {
+      "id": "t_005",
+      "kind": "market_trend",
+      "scope": "merchant",
+      "source": "external",
+      "merchant_id": "m_005",
+      "urgency": 3,
+      "payload": {"trend": "diabetes screening queries up 45%", "locality": "Jayanagar"},
+      "suppression_key": "trend:diabetes:m_005:2026-W26",
+      "expires_at": "2026-07-05T00:00:00Z"
+    },
+    {
+      "id": "t_006",
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "source": "internal",
+      "merchant_id": "m_004",
+      "urgency": 4,
+      "payload": {"metric": "footfall", "delta_pct": -18, "current": 48, "prev": 59},
+      "suppression_key": "perf_dip:footfall:m_004",
+      "expires_at": "2026-07-01T00:00:00Z"
+    },
+    {
+      "id": "t_007",
+      "kind": "low_rating_alert",
+      "scope": "merchant",
+      "source": "internal",
+      "merchant_id": "m_006",
+      "urgency": 5,
+      "payload": {"current_rating": 3.6, "previous_rating": 4.2, "points_dropped": 0.6},
+      "suppression_key": "low_rating:m_006:2026-W26",
+      "expires_at": "2026-07-02T00:00:00Z"
+    }
+  ]
+}

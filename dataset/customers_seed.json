@@ -1,0 +1,50 @@
+{
+  "customers": [
+    {
+      "customer_id": "c_001",
+      "merchant_id": "m_001",
+      "identity": {
+        "name": "Priya Sharma",
+        "phone": "+919876543210",
+        "language": "Hindi"
+      },
+      "relationship": {
+        "first_visit": "2025-06-15",
+        "last_visit": "2025-12-10",
+        "visits_total": 4,
+        "services_used": ["Dental Cleaning", "Fluoride Treatment"],
+        "lifetime_value": 1200
+      },
+      "state": "lapsed_soft",
+      "preferences": {
+        "preferred_slots": ["weekday evening", "Saturday morning"],
+        "preferred_channel": "whatsapp",
+        "opt_in": true
+      },
+      "consent": {"opted_in_at": "2025-06-15", "scope": "appointment_reminders"}
+    },
+    {
+      "customer_id": "c_002",
+      "merchant_id": "m_002",
+      "identity": {
+        "name": "Anita Nair",
+        "phone": "+919876543211",
+        "language": "English"
+      },
+      "relationship": {
+        "first_visit": "2025-08-20",
+        "last_visit": "2026-02-14",
+        "visits_total": 6,
+        "services_used": ["Haircut", "Hair Colour"],
+        "lifetime_value": 2400
+      },
+      "state": "lapsed_soft",
+      "preferences": {
+        "preferred_slots": ["Saturday afternoon"],
+        "preferred_channel": "whatsapp",
+        "opt_in": true
+      },
+      "consent": {"opted_in_at": "2025-08-20", "scope": "offers_and_reminders"}
+    }
+  ]
+}

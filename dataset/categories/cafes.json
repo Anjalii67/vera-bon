@@ -1,0 +1,40 @@
+{
+  "slug": "cafes",
+  "display_name": "Cafes & Coffee Shops",
+  "voice": {
+    "tone": "casual-friendly",
+    "persona": "the barista who remembers your order",
+    "vocab_ok": ["brew", "vibe", "wifi", "seating", "work-friendly", "regulars"],
+    "vocab_taboo": ["best coffee in city", "guaranteed", "world-class"]
+  },
+  "peer_stats": {
+    "avg_ctr": 4.6,
+    "avg_calls": 33,
+    "avg_views": 900,
+    "avg_rating": 4.4,
+    "city": "Bangalore"
+  },
+  "offer_catalog": [
+    {"title": "Filter Coffee @ ₹49", "price": 49, "description": "South Indian filter coffee"},
+    {"title": "Cold Brew @ ₹129", "price": 129, "description": "12-hour cold brew"},
+    {"title": "Work From Cafe Pass @ ₹199", "price": 199, "description": "4-hour seat + 2 drinks + wifi"},
+    {"title": "Pastry + Coffee Combo @ ₹179", "price": 179, "description": "Any pastry + any coffee"}
+  ],
+  "digest": [
+    {
+      "title": "WFH crowd now drives 35% of weekday cafe footfall in Bangalore (magicpin data Jun 2026)",
+      "source": "magicpin data Jun 2026",
+      "summary": "Cafes offering bundled wifi+seating passes see 22% higher weekday afternoon footfall than those without.",
+      "relevance": "Cafes near tech parks / coworking hubs with weak weekday afternoon traffic"
+    }
+  ],
+  "trend_signals": [
+    {"query": "cafe with wifi near me", "growth_pct": 44, "period": "30d"},
+    {"query": "work friendly cafe", "growth_pct": 37, "period": "30d"},
+    {"query": "cold brew near me", "growth_pct": 26, "period": "30d"}
+  ],
+  "seasonal_beats": [
+    {"month_range": "03-06", "event": "summer cold beverage demand", "action": "cold brew / iced coffee push"},
+    {"month_range": "11-01", "event": "winter hot beverage + cozy seating demand", "action": "hot beverage combo push"}
+  ]
+}

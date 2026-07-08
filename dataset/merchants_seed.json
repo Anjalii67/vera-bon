@@ -1,0 +1,130 @@
+{
+  "merchants": [
+    {
+      "merchant_id": "m_001",
+      "category_slug": "dentists",
+      "identity": {
+        "name": "Dr. Meera Dental Clinic",
+        "owner_first_name": "Meera",
+        "locality": "Lajpat Nagar",
+        "city": "Delhi",
+        "languages": ["English", "Hindi"],
+        "verified": true
+      },
+      "performance": {
+        "views": 480, "calls": 18, "ctr": 2.1,
+        "views_delta_7d": -0.08, "calls_delta_7d": -0.12,
+        "rating": 4.4, "review_count": 62
+      },
+      "offers": [{"id": "o1", "title": "Dental Cleaning @ ₹299", "price": 299, "status": "active"}],
+      "signals": ["ctr_below_peer_median", "stale_posts"],
+      "customer_aggregate": {"total": 210, "active": 132, "lapsed": 78, "recall_due": 23},
+      "subscription": {"status": "active"}
+    },
+    {
+      "merchant_id": "m_002",
+      "category_slug": "salons",
+      "identity": {
+        "name": "Glamour Touch Salon",
+        "owner_first_name": "Priya",
+        "locality": "Koramangala",
+        "city": "Bangalore",
+        "languages": ["English", "Kannada"],
+        "verified": true
+      },
+      "performance": {
+        "views": 820, "calls": 31, "ctr": 3.8,
+        "views_delta_7d": -0.20, "calls_delta_7d": -0.31,
+        "rating": 4.6, "review_count": 145
+      },
+      "offers": [{"id": "o2", "title": "Haircut @ ₹99", "price": 99, "status": "active"}],
+      "signals": ["weekend_bookings_dropped"],
+      "customer_aggregate": {"total": 340, "active": 180, "lapsed": 160, "recall_due": 45},
+      "subscription": {"status": "active"}
+    },
+    {
+      "merchant_id": "m_003",
+      "category_slug": "gyms",
+      "identity": {
+        "name": "FitZone Gym",
+        "owner_first_name": "Rahul",
+        "locality": "Andheri West",
+        "city": "Mumbai",
+        "languages": ["Hindi", "English"],
+        "verified": false
+      },
+      "performance": {
+        "views": 640, "calls": 22, "ctr": 3.4,
+        "views_delta_7d": 0.08, "calls_delta_7d": 0.15,
+        "rating": 4.1, "review_count": 89
+      },
+      "offers": [{"id": "o3", "title": "Monthly Membership @ ₹1499", "price": 1499, "status": "active"}],
+      "signals": ["new_competitor_opened_nearby"],
+      "customer_aggregate": {"total": 185, "active": 110, "lapsed": 75, "recall_due": 0},
+      "subscription": {"status": "active"}
+    },
+    {
+      "merchant_id": "m_004",
+      "category_slug": "restaurants",
+      "identity": {
+        "name": "Spice Garden",
+        "owner_first_name": "Vikram",
+        "locality": "Connaught Place",
+        "city": "Delhi",
+        "languages": ["Hindi", "English"],
+        "verified": true
+      },
+      "performance": {
+        "views": 1100, "calls": 48, "ctr": 4.8,
+        "views_delta_7d": -0.12, "calls_delta_7d": -0.18,
+        "rating": 4.3, "review_count": 280
+      },
+      "offers": [{"id": "o4", "title": "Lunch Thali @ ₹149", "price": 149, "status": "active"}],
+      "signals": ["lunch_footfall_dropped"],
+      "customer_aggregate": {"total": 620, "active": 390, "lapsed": 230, "recall_due": 0},
+      "subscription": {"status": "active"}
+    },
+    {
+      "merchant_id": "m_005",
+      "category_slug": "pharmacies",
+      "identity": {
+        "name": "MedPlus Pharmacy",
+        "owner_first_name": "Suresh",
+        "locality": "Jayanagar",
+        "city": "Bangalore",
+        "languages": ["Kannada", "English"],
+        "verified": true
+      },
+      "performance": {
+        "views": 680, "calls": 38, "ctr": 2.4,
+        "views_delta_7d": -0.08, "calls_delta_7d": -0.10,
+        "rating": 4.5, "review_count": 160
+      },
+      "offers": [{"id": "o5", "title": "Free BP Check", "price": 0, "status": "active"}],
+      "signals": ["ctr_below_peer_median"],
+      "customer_aggregate": {"total": 310, "active": 210, "lapsed": 100, "recall_due": 0},
+      "subscription": {"status": "active"}
+    },
+    {
+      "merchant_id": "m_006",
+      "category_slug": "cafes",
+      "identity": {
+        "name": "Brew & Co",
+        "owner_first_name": "Arjun",
+        "locality": "Indiranagar",
+        "city": "Bangalore",
+        "languages": ["English", "Kannada"],
+        "verified": true
+      },
+      "performance": {
+        "views": 950, "calls": 29, "ctr": 3.1,
+        "views_delta_7d": -0.15, "calls_delta_7d": -0.05,
+        "rating": 3.6, "review_count": 94
+      },
+      "offers": [{"id": "o6", "title": "Work From Cafe Pass @ ₹199", "price": 199, "status": "active"}],
+      "signals": ["rating_dropped"],
+      "customer_aggregate": {"total": 280, "active": 190, "lapsed": 90, "recall_due": 0},
+      "subscription": {"status": "active"}
+    }
+  ]
+}
